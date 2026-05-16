@@ -1,0 +1,129 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build C Program",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "-DUTF8PROC_STATIC",                  // static library usage
+                "${workspaceFolder}/src/main.c",
+                "${workspaceFolder}/src/utils/utils.c",
+                "${workspaceFolder}/src/index/posting_list.c",
+                "${workspaceFolder}/include/cjson/cJSON.c",
+                "${workspaceFolder}/include/utf8proc/utf8proc.c",
+                "-I${workspaceFolder}/include/cjson",
+                "-I${workspaceFolder}/include/utf8proc",
+                "-I${workspaceFolder}/src/utils",
+                "-o",
+                "${workspaceFolder}/main"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"],
+            "detail": "Compiling C program"
+        },
+        {
+            "label": "json parse test",
+            "type": "shell",
+            "command": "make",
+            "args": ["test_json_parsing"],  
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "vector test",
+            "type": "shell",
+            "command": "make",
+            "args": ["test_vector"],  
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "vector test cache homogenous",
+            "type": "shell",
+            "command": "make",
+            "args": ["test_vector_cc"],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "fst test",
+            "type": "shell",
+            "command": "make",
+            "args": ["test_fst"],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "tokenizer test",
+            "type": "shell",
+            "command": "make",
+            "args": ["test_tokenizer"],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "memory alloc test",
+            "type": "shell",
+            "command": "make",
+            "args": ["test_memory_alloc"],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "hash map test",
+            "type": "shell",
+            "command": "make",
+            "args": ["test_hash_map"],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "document parse test",
+            "type": "shell",
+            "command": "make",
+            "args": ["test_document_parse"],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "vec arena test",
+            "type": "shell",
+            "command": "make",
+            "args": ["test_vec_arena"],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}

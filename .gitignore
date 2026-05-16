@@ -1,0 +1,33 @@
+# Compiled test binaries (named test_* with no extension, alongside their .c sources)
+tests/**/test_*
+!tests/**/*.c
+!tests/**/*.h
+!tests/**/*.json
+
+# Build output
+build/*
+!build/.gitkeep
+
+# Object files and other compiled artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+
+# Vendored third-party deps — fetched separately, not tracked.
+# Reproduce with:
+#   git clone https://github.com/DaveGamble/cJSON.git           include/cjson
+#   git clone https://github.com/ThrowTheSwitch/Unity.git       include/unity
+#   git clone https://github.com/JuliaStrings/utf8proc.git      include/utf8proc
+include/
+
+# Per-user Claude Code settings + local-only project context
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Editor / OS noise
+*.swp
+*.swo
+.DS_Store

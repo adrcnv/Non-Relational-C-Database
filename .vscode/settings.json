@@ -1,0 +1,24 @@
+{
+    // ── Platform config: update these two paths for your system ──
+    "C_Cpp.default.compilerPath": "/usr/bin/gcc",
+    "miDebuggerPath": "/usr/bin/gdb",
+    "files.associations": {
+        "stdlib.h": "c",
+        "stdio.h": "c",
+        "unity.h": "c",
+        "json_parse.h": "c",
+        "utf8proc.h": "c",
+        "cjson.h": "c",
+        "posting_list.h": "c",
+        "utils.h": "c",
+        "tokenizer.h": "c",
+        "string.h": "c",
+        "variant": "c",
+        "time.h": "c",
+        "attribute.h": "c",
+        "memory_alloc.h": "c",
+        "fst.h": "c",
+        "allocator.h": "c"
+    },
+    "makefile.configureOnOpen": false
+}
